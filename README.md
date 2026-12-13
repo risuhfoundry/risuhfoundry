@@ -1,156 +1,118 @@
-<p align="center">
-  <img src="./foundry-terminal.svg" width="100%" alt="Rishab Gautam — student developer and systems builder" />
-</p>
+<pre>
+╭──────────────────────────────────────────────────────────────╮
+│  ● ● ●   R I S U H F O U N D R Y           [ TERMINAL / 01 ] │
+╰──────────────────────────────────────────────────────────────╯
+  FOUNDRY // developer portfolio
+  AI · Embedded systems · Full-stack · Native applications
+  ────────────────────────────────────────────────────────────
 
-<p align="center">
-  <a href="mailto:risuhfoundry@gmail.com"><img alt="Email" src="https://img.shields.io/badge/EMAIL-risuhfoundry%40gmail.com-0b2026?style=for-the-badge&logo=gmail&logoColor=35f2b4&labelColor=0d151c"/></a>
-  <a href="https://github.com/risuhfoundry?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/EXPLORE-repositories-0b2026?style=for-the-badge&logo=github&logoColor=35f2b4&labelColor=0d151c"/></a>
-</p>
+<strong>rishab@foundry:~$ whoami</strong>
+  RISHAB GAUTAM
+  Student developer / Systems builder
+  Building from the circuit board to the cloud.
 
-## `01` ── `$ cat /etc/profile`
+<strong>rishab@foundry:~$ cat ~/.profile</strong>
+  I build practical software and hardware prototypes.
+  My work spans microcontroller firmware, AI applications,
+  device integration and cloud-connected software.
 
-```yaml
-identity: Rishab Gautam
-handle: risuhfoundry
-role: Student Developer
-focus:
-  - AI applications and agentic workflows
-  - Embedded systems and hardware integration
-  - Full-stack and native desktop software
-approach: prototype -> validate -> iterate
-```
+  PHILOSOPHY  prototype → validate → iterate
+  INTERESTS   local-first systems, developer tools, applied AI
+  CONTACT     <a href="mailto:risuhfoundry@gmail.com">risuhfoundry@gmail.com</a>
 
-I build practical software and hardware prototypes, from microcontroller firmware to cloud-connected applications. I am especially interested in local-first systems, device integration and tools that solve real problems.
+<strong>rishab@foundry:~$ tree ~/projects --featured</strong>
 
-> **From the circuit board to the cloud.**
+  ~/projects
+  │
+  ├── <strong><a href="https://github.com/risuhfoundry/Guardian-X">Guardian-X</a></strong>                       [FIRMWARE]
+  │   Local-first palm-based student dismissal.
+  │   ESP32-S3 · C++ · SEN0677 · PlatformIO
+  │   Storage and Wi-Fi provisioning implemented.
+  │   Hardware validation and dismissal workflow pending.
+  │
+  ├── <strong><a href="https://github.com/risuhfoundry/YANTRA">YANTRA</a></strong>                           [PROTOTYPE]
+  │   AI-native learning platform with learner profiles,
+  │   authentication, AI chat and interactive Python room.
+  │   Next.js · Python · Supabase · Pyodide
+  │
+  ├── <strong><a href="https://github.com/risuhfoundry/Auvia">Auvia</a></strong>                             [DEVELOPMENT]
+  │   Windows multi-output audio routing application.
+  │   Rust · WASAPI · Tauri · React
+  │
+  ├── <strong><a href="https://github.com/risuhfoundry/Witness">Witness</a></strong>                           [HACKATHON]
+  │   Room-aware mystery game using vision and live AI voice.
+  │   Gemini Live · FastAPI · React · Google Cloud
+  │
+  ├── <strong><a href="https://github.com/risuhfoundry/PresenTap">PresenTap</a></strong>                         [MVP]
+  │   RFID attendance platform for educational institutions.
+  │   ESP8266 · RC522 · Next.js · Supabase
+  │
+  └── <strong><a href="https://github.com/risuhfoundry/Vaidy">Vaidy</a></strong>                             [PROTOTYPE]
+      Health-report extraction and evidence-aware AI chat.
+      Python · SQLite · ONNX · NVIDIA NIM
+      Not a medical diagnosis tool.
 
-## `02` ── `$ ls ./featured-projects`
+<strong>rishab@foundry:~$ ls -la ~/projects/archive</strong>
 
-### `01` · [Guardian X](https://github.com/risuhfoundry/Guardian-X)
+  <a href="https://github.com/risuhfoundry/GUARDIANX">GUARDIANX</a>                Staff dashboard + palm firmware
+  <a href="https://github.com/risuhfoundry/DismissFlow-EPS">DismissFlow-EPS</a>          QR-based school pickup prototype
+  <a href="https://github.com/risuhfoundry/Vopai">Vopai</a>                    Conversational voice-agent builder
+  <a href="https://github.com/risuhfoundry/Faraway-examshield">Faraway-examshield</a>       Exam security / forensic tracing
+  <a href="https://github.com/risuhfoundry/Sambal">Sambal</a>                   Community resource allocation demo
+  <a href="https://github.com/risuhfoundry/Code-Editor-Yantra-">Code-Editor-Yantra-</a>      Browser-based code editor
+  <a href="https://github.com/risuhfoundry/Universal_Telegram_LLM_Bot">Universal_Telegram_LLM_Bot</a>
+                           Configurable Python LLM bot
+  <a href="https://github.com/risuhfoundry/Hercules">Hercules</a>                 Limited public documentation
+  <a href="https://github.com/risuhfoundry/Faraway-examshield-1">Faraway-examshield-1</a>     Related ExamShield repository
+  <a href="https://github.com/risuhfoundry/receipt">receipt</a>                  Hack Club generative-art activity
 
-![FIRMWARE](https://img.shields.io/badge/FIRMWARE-0b2026?style=flat-square&labelColor=0d151c&color=147d69) [![Last commit](https://img.shields.io/github/last-commit/risuhfoundry/Guardian-X?style=flat-square&label=updated&color=237c95&labelColor=0d151c)](https://github.com/risuhfoundry/Guardian-X/commits/main/)
+  NOTE: Project labels describe development scope.
+        They do not imply production deployment.
 
-Local-first palm-based school dismissal firmware. Local storage and Wi-Fi provisioning implemented; hardware validation and dismissal workflow pending.
+<strong>rishab@foundry:~$ neofetch --developer</strong>
+  
+       ╭───────────╮       USER       rishab@foundry
+    ───┤           ├───    ROLE       Student developer
+    ───┤    &lt;/&gt;    ├───    DOMAINS    AI / Hardware / Software
+    ───┤           ├───    LANGS      TypeScript, JavaScript,
+       ╰───────────╯                  Python, C++, Rust
 
-<sub><code>ESP32-S3 · C++ · SEN0677 · PlatformIO</code></sub>
+  WEB       Next.js · React · Vite · Node.js · FastAPI
+  DATA      Supabase · PostgreSQL · SQLite
+  AI        LLM APIs · RAG · Gemini · NVIDIA NIM · ONNX
+            Ollama · Document extraction · Speech interfaces
+  EMBEDDED  ESP32 · ESP8266 · Arduino · RFID · OLED
+            Bluetooth · Wi-Fi · PlatformIO
+  SYSTEMS   Rust · Tauri · WASAPI · Linux · Raspberry Pi
+  TOOLS     Git · Docker
 
-### `02` · [Yantra](https://github.com/risuhfoundry/YANTRA)
+<strong>rishab@foundry:~$ cat ~/logs/recognition.log</strong>
 
-![PROTOTYPE](https://img.shields.io/badge/PROTOTYPE-0b2026?style=flat-square&labelColor=0d151c&color=147d69) [![Last commit](https://img.shields.io/github/last-commit/risuhfoundry/YANTRA?style=flat-square&label=updated&color=237c95&labelColor=0d151c)](https://github.com/risuhfoundry/YANTRA/commits/main/)
+  [1ST PLACE]   Kala Tech AI Innovation Sprint
+                Team of two
 
-AI-native learning platform prototype with authentication, learner profiles, AI chat and a Python coding room.
+  [PARTICIPANT] National Innovation Challenge 2.0
+  [PARTICIPANT] iQOO Builders Cup
+  [PROJECT]     Gemini Live Agent Challenge / Witness
+  [PROJECT]     FAR AWAY Hackathon / Vopai
 
-<sub><code>Next.js · Supabase · Python · Pyodide</code></sub>
+<strong>rishab@foundry:~$ git remote -v</strong>
 
-### `03` · [Auvia](https://github.com/risuhfoundry/Auvia)
+  origin    <a href="https://github.com/risuhfoundry">github.com/risuhfoundry</a>
+  repos     <a href="https://github.com/risuhfoundry?tab=repositories">Browse all repositories</a>
+  activity  <a href="https://github.com/risuhfoundry?tab=overview">GitHub contribution history</a>
 
-![DEVELOPMENT](https://img.shields.io/badge/DEVELOPMENT-0b2026?style=flat-square&labelColor=0d151c&color=147d69) [![Last commit](https://img.shields.io/github/last-commit/risuhfoundry/Auvia?style=flat-square&label=updated&color=237c95&labelColor=0d151c)](https://github.com/risuhfoundry/Auvia/commits/main/)
+<strong>rishab@foundry:~$ cat ~/contact.txt</strong>
 
-Native Windows desktop application for multi-output system audio routing.
+  Open to collaborating on AI applications, embedded systems,
+  developer tools and practical software prototypes.
 
-<sub><code>Rust · WASAPI · Tauri · React</code></sub>
+  email     <a href="mailto:risuhfoundry@gmail.com">risuhfoundry@gmail.com</a>
+  github    <a href="https://github.com/risuhfoundry">@risuhfoundry</a>
 
-### `04` · [Witness](https://github.com/risuhfoundry/Witness)
+  ────────────────────────────────────────────────────────────
+  END OF PROFILE // keep building, keep learning.
+  ────────────────────────────────────────────────────────────
 
-![HACKATHON BUILD](https://img.shields.io/badge/HACKATHON_BUILD-0b2026?style=flat-square&labelColor=0d151c&color=147d69) [![Last commit](https://img.shields.io/github/last-commit/risuhfoundry/Witness?style=flat-square&label=updated&color=237c95&labelColor=0d151c)](https://github.com/risuhfoundry/Witness/commits/main/)
-
-Room-aware mystery game combining camera input and real-time AI voice interrogation.
-
-<sub><code>Gemini Live · FastAPI · React · Google Cloud</code></sub>
-
-### `05` · [PresenTap](https://github.com/risuhfoundry/PresenTap)
-
-![MVP](https://img.shields.io/badge/MVP-0b2026?style=flat-square&labelColor=0d151c&color=147d69) [![Last commit](https://img.shields.io/github/last-commit/risuhfoundry/PresenTap?style=flat-square&label=updated&color=237c95&labelColor=0d151c)](https://github.com/risuhfoundry/PresenTap/commits/main/)
-
-RFID attendance platform MVP targeting low-cost school and college devices.
-
-<sub><code>ESP8266 · RC522 · Next.js · Supabase</code></sub>
-
-### `06` · [Vaidy](https://github.com/risuhfoundry/Vaidy)
-
-![PROTOTYPE](https://img.shields.io/badge/PROTOTYPE-0b2026?style=flat-square&labelColor=0d151c&color=147d69) [![Last commit](https://img.shields.io/github/last-commit/risuhfoundry/Vaidy?style=flat-square&label=updated&color=237c95&labelColor=0d151c)](https://github.com/risuhfoundry/Vaidy/commits/main/)
-
-AI-assisted health-report extraction, retrieval and evidence-aware chat. Not a diagnostic tool.
-
-<sub><code>Python · SQLite · ONNX · NVIDIA NIM</code></sub>
-
-
-## `03` ── `$ ls ./project-archive`
-
-| Repository | Description |
-| :--- | :--- |
-| [Guardian X — web](https://github.com/risuhfoundry/GUARDIANX) | Authenticated staff dashboard and palm sensor firmware; end-to-end integration unfinished. |
-| [DismissFlow](https://github.com/risuhfoundry/DismissFlow-EPS) | QR-based school pickup and teacher approval prototype. |
-| [Vopai](https://github.com/risuhfoundry/Vopai) | Conversational voice-agent builder using NVIDIA NIM and Sarvam AI. |
-| [ExamShield](https://github.com/risuhfoundry/Faraway-examshield) | Examination security and forensic watermark tracing prototype. |
-| [Sambal / Lifeline](https://github.com/risuhfoundry/Sambal) | Community resilience and resource allocation demo with simulated data. |
-| [Yantra Code Editor](https://github.com/risuhfoundry/Code-Editor-Yantra-) | Browser-based code editor development project. |
-| [Telegram LLM Bot](https://github.com/risuhfoundry/Universal_Telegram_LLM_Bot) | Configurable Python bot for OpenAI-compatible model endpoints. |
-
-<details>
-<summary><code>ls --all</code> · Additional public repositories</summary>
-
-- [Hercules](https://github.com/risuhfoundry/Hercules) — limited public documentation.
-- [ExamShield alternate repository](https://github.com/risuhfoundry/Faraway-examshield-1) — related project repository.
-- [Receipt](https://github.com/risuhfoundry/receipt) — Hack Club generative-art activity repository.
-
-</details>
-
-<sub>Project labels describe development scope, not production readiness. Last-update badges reflect repository commits, not verified deployments.</sub>
-
-## `04` ── `$ neofetch --stack`
-
-**`LANGUAGES`**
-
-![TypeScript](https://img.shields.io/badge/TypeScript-101e26?style=flat-square&logo=typescript&logoColor=35f2b4) ![JavaScript](https://img.shields.io/badge/JavaScript-101e26?style=flat-square&logo=javascript&logoColor=35f2b4) ![Python](https://img.shields.io/badge/Python-101e26?style=flat-square&logo=python&logoColor=35f2b4) ![C++](https://img.shields.io/badge/C%2B%2B-101e26?style=flat-square&logo=cplusplus&logoColor=35f2b4) ![Rust](https://img.shields.io/badge/Rust-101e26?style=flat-square&logo=rust&logoColor=35f2b4)
-
-**`WEB / BACKEND`**
-
-![Next.js](https://img.shields.io/badge/Next.js-101e26?style=flat-square&logo=nextdotjs&logoColor=35f2b4) ![React](https://img.shields.io/badge/React-101e26?style=flat-square&logo=react&logoColor=35f2b4) ![Vite](https://img.shields.io/badge/Vite-101e26?style=flat-square&logo=vite&logoColor=35f2b4) ![Node.js](https://img.shields.io/badge/Node.js-101e26?style=flat-square&logo=nodedotjs&logoColor=35f2b4) ![FastAPI](https://img.shields.io/badge/FastAPI-101e26?style=flat-square&logo=fastapi&logoColor=35f2b4) ![Supabase](https://img.shields.io/badge/Supabase-101e26?style=flat-square&logo=supabase&logoColor=35f2b4) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-101e26?style=flat-square&logo=postgresql&logoColor=35f2b4)
-
-**`EMBEDDED / SYSTEMS`**
-
-![ESP32](https://img.shields.io/badge/ESP32-101e26?style=flat-square&logo=espressif&logoColor=35f2b4) ![ESP8266](https://img.shields.io/badge/ESP8266-101e26?style=flat-square&logo=espressif&logoColor=35f2b4) ![Arduino](https://img.shields.io/badge/Arduino-101e26?style=flat-square&logo=arduino&logoColor=35f2b4) ![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-101e26?style=flat-square&logo=raspberrypi&logoColor=35f2b4) ![PlatformIO](https://img.shields.io/badge/PlatformIO-101e26?style=flat-square&logo=platformio&logoColor=35f2b4) ![Linux](https://img.shields.io/badge/Linux-101e26?style=flat-square&logo=linux&logoColor=35f2b4) ![Tauri](https://img.shields.io/badge/Tauri-101e26?style=flat-square&logo=tauri&logoColor=35f2b4) ![Docker](https://img.shields.io/badge/Docker-101e26?style=flat-square&logo=docker&logoColor=35f2b4) ![Git](https://img.shields.io/badge/Git-101e26?style=flat-square&logo=git&logoColor=35f2b4)
-
-**`AI / VOICE`**
-
-![Gemini](https://img.shields.io/badge/Gemini-101e26?style=flat-square&logo=googlegemini&logoColor=35f2b4) ![NVIDIA NIM](https://img.shields.io/badge/NVIDIA_NIM-101e26?style=flat-square&logo=nvidia&logoColor=35f2b4) ![ONNX](https://img.shields.io/badge/ONNX-101e26?style=flat-square&logo=onnx&logoColor=35f2b4) ![Ollama](https://img.shields.io/badge/Ollama-101e26?style=flat-square&logo=ollama&logoColor=35f2b4)
-
-
-<sub>Technical focus also includes RFID, Bluetooth, OLED interfaces, WASAPI, retrieval-augmented generation, document extraction and speech interfaces.</sub>
-
-## `05` ── `$ cat ./recognition.log`
-
-| Event | Recognition |
-| :--- | :--- |
-| Kala Tech AI Innovation Sprint | **1st place · team of two** |
-| National Innovation Challenge 2.0 | Participant |
-| iQOO Builders Cup | Participant |
-| Gemini Live Agent Challenge | Witness project |
-| FAR AWAY Hackathon | Vopai project |
-
-## `06` ── `$ git log --activity`
-
-<p align="center">
-  <a href="https://github.com/risuhfoundry?tab=followers"><img alt="GitHub followers" src="https://img.shields.io/github/followers/risuhfoundry?style=for-the-badge&label=FOLLOWERS&logo=github&color=147d69&labelColor=0d151c"/></a>
-  <a href="https://github.com/risuhfoundry?tab=repositories"><img alt="GitHub stars" src="https://img.shields.io/github/stars/risuhfoundry?style=for-the-badge&label=STARS&logo=github&color=237c95&labelColor=0d151c"/></a>
-</p>
-<p align="center">
-  <a href="https://github.com/risuhfoundry">
-    <img width="100%" alt="Public GitHub contribution activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=risuhfoundry&amp;bg_color=071219&amp;color=9ab8bd&amp;line=35f2b4&amp;point=d5fff1&amp;area=true&amp;area_color=147d69&amp;hide_border=true&amp;custom_title=Contribution%20activity"/>
-  </a>
-</p>
-
-<sub>Metrics are supplied by GitHub and third-party badge/graph services; they may be cached or temporarily unavailable. See the native contribution calendar below this README for GitHub's own view.</sub>
-
-## `07` ── `$ connect --collaborate`
-
-Open to collaboration on AI applications, embedded systems, developer tools and practical software prototypes.
-
-[Email](mailto:risuhfoundry@gmail.com) · [GitHub](https://github.com/risuhfoundry)
-
----
-
-<p align="center">
-  <code>rishab@foundry:~$ keep_building <strong>▌</strong></code>
-</p>
+<strong>rishab@foundry:~$ ▌</strong>
+</pre>
