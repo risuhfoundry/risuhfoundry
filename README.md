@@ -1,9 +1,9 @@
 <div align="center">
   <a href="https://risuhfoundry.github.io/risuhfoundry/">
-    <img src="./assets/foundry-profile.svg" width="100%" alt="Rishab Gautam — student developer and systems builder. Open the interactive terminal." />
+    <img src="./assets/foundry-profile.svg" width="100%" alt="Rishab Gautam — student developer and systems builder. Open the interactive cyber portfolio." />
   </a>
 
-  [`./portfolio --interactive`](https://risuhfoundry.github.io/risuhfoundry/) &nbsp;·&nbsp; [`start tour`](https://risuhfoundry.github.io/risuhfoundry/?cmd=tour) &nbsp;·&nbsp; [`help`](https://risuhfoundry.github.io/risuhfoundry/?cmd=help) &nbsp;·&nbsp; [`email`](mailto:risuhfoundry@gmail.com)
+  [**Launch futuristic portfolio ↗**](https://risuhfoundry.github.io/risuhfoundry/) &nbsp;·&nbsp; [`./terminal`](https://risuhfoundry.github.io/risuhfoundry/terminal.html) &nbsp;·&nbsp; [`start tour`](https://risuhfoundry.github.io/risuhfoundry/terminal.html?cmd=tour) &nbsp;·&nbsp; [`help`](https://risuhfoundry.github.io/risuhfoundry/terminal.html?cmd=help) &nbsp;·&nbsp; [`email`](mailto:risuhfoundry@gmail.com)
 </div>
 
 ## `01 / whoami`
@@ -17,7 +17,7 @@ I build practical software and hardware prototypes that connect devices, intelli
   interests    applied AI · device integration · developer tools
 ```
 
-[`cat about.txt`](https://risuhfoundry.github.io/risuhfoundry/?cmd=about) &nbsp; / &nbsp; [`neofetch`](https://risuhfoundry.github.io/risuhfoundry/?cmd=neofetch)
+[`cat about.txt`](https://risuhfoundry.github.io/risuhfoundry/terminal.html?cmd=about) &nbsp; / &nbsp; [`neofetch`](https://risuhfoundry.github.io/risuhfoundry/terminal.html?cmd=neofetch)
 
 ---
 
@@ -37,7 +37,7 @@ Palm-based student dismissal firmware. Local storage and provisioning implemente
 
 <sub><code>ESP32-S3 · C++ · SEN0677</code></sub>
 
-[Source ↗](https://github.com/risuhfoundry/Guardian-X) · [`terminal`](https://risuhfoundry.github.io/risuhfoundry/?cmd=cat%20Guardian-X)
+[Source ↗](https://github.com/risuhfoundry/Guardian-X) · [`terminal`](https://risuhfoundry.github.io/risuhfoundry/terminal.html?cmd=cat%20Guardian-X)
 
 </td>
 <td width="50%" valign="top">
@@ -50,7 +50,7 @@ AI-native learning prototype with authentication, learner profiles, chat and an 
 
 <sub><code>Next.js · Supabase · Python</code></sub>
 
-[Source ↗](https://github.com/risuhfoundry/YANTRA) · [`terminal`](https://risuhfoundry.github.io/risuhfoundry/?cmd=cat%20YANTRA)
+[Source ↗](https://github.com/risuhfoundry/YANTRA) · [`terminal`](https://risuhfoundry.github.io/risuhfoundry/terminal.html?cmd=cat%20YANTRA)
 
 </td>
 </tr>
@@ -65,7 +65,7 @@ Windows multi-output audio routing application under development.
 
 <sub><code>Rust · WASAPI · Tauri</code></sub>
 
-[Source ↗](https://github.com/risuhfoundry/Auvia) · [`terminal`](https://risuhfoundry.github.io/risuhfoundry/?cmd=cat%20Auvia)
+[Source ↗](https://github.com/risuhfoundry/Auvia) · [`terminal`](https://risuhfoundry.github.io/risuhfoundry/terminal.html?cmd=cat%20Auvia)
 
 </td>
 <td width="50%" valign="top">
@@ -78,7 +78,7 @@ Room-aware mystery game using camera input and real-time AI voice. Hackathon bui
 
 <sub><code>Gemini Live · FastAPI · React</code></sub>
 
-[Source ↗](https://github.com/risuhfoundry/Witness) · [`terminal`](https://risuhfoundry.github.io/risuhfoundry/?cmd=cat%20Witness)
+[Source ↗](https://github.com/risuhfoundry/Witness) · [`terminal`](https://risuhfoundry.github.io/risuhfoundry/terminal.html?cmd=cat%20Witness)
 
 </td>
 </tr>
@@ -93,7 +93,7 @@ RFID attendance platform MVP for schools and colleges.
 
 <sub><code>ESP8266 · RC522 · Supabase</code></sub>
 
-[Source ↗](https://github.com/risuhfoundry/PresenTap) · [`terminal`](https://risuhfoundry.github.io/risuhfoundry/?cmd=cat%20PresenTap)
+[Source ↗](https://github.com/risuhfoundry/PresenTap) · [`terminal`](https://risuhfoundry.github.io/risuhfoundry/terminal.html?cmd=cat%20PresenTap)
 
 </td>
 <td width="50%" valign="top">
@@ -106,7 +106,7 @@ Health-report extraction, retrieval and evidence-aware chat prototype; not a dia
 
 <sub><code>Python · ONNX · NVIDIA NIM</code></sub>
 
-[Source ↗](https://github.com/risuhfoundry/Vaidy) · [`terminal`](https://risuhfoundry.github.io/risuhfoundry/?cmd=cat%20Vaidy)
+[Source ↗](https://github.com/risuhfoundry/Vaidy) · [`terminal`](https://risuhfoundry.github.io/risuhfoundry/terminal.html?cmd=cat%20Vaidy)
 
 </td>
 </tr>
@@ -130,7 +130,7 @@ Health-report extraction, retrieval and evidence-aware chat prototype; not a dia
 
 </details>
 
-[`projects --all`](https://risuhfoundry.github.io/risuhfoundry/?cmd=projects%20--all) &nbsp; / &nbsp; [`source index`](https://github.com/risuhfoundry?tab=repositories)
+[`projects --all`](https://risuhfoundry.github.io/risuhfoundry/terminal.html?cmd=projects%20--all) &nbsp; / &nbsp; [`source index`](https://github.com/risuhfoundry?tab=repositories)
 
 <sub>Projects are labeled by development scope; prototypes and demos are not represented as production deployments.</sub>
 
@@ -176,7 +176,7 @@ Health-report extraction, retrieval and evidence-aware chat prototype; not a dia
 | Gemini Live Agent Challenge | Witness project |
 | FAR AWAY Hackathon | Vopai project |
 
-[`read recognition.log`](https://risuhfoundry.github.io/risuhfoundry/?cmd=achievements)
+[`read recognition.log`](https://risuhfoundry.github.io/risuhfoundry/terminal.html?cmd=achievements)
 
 ---
 
@@ -194,7 +194,7 @@ Health-report extraction, retrieval and evidence-aware chat prototype; not a dia
   origin  github.com/risuhfoundry
 ```
 
-[`stats`](https://risuhfoundry.github.io/risuhfoundry/?cmd=stats) &nbsp; / &nbsp; [`repos`](https://risuhfoundry.github.io/risuhfoundry/?cmd=repos) &nbsp; / &nbsp; [`git log`](https://risuhfoundry.github.io/risuhfoundry/?cmd=git%20log)
+[`stats`](https://risuhfoundry.github.io/risuhfoundry/terminal.html?cmd=stats) &nbsp; / &nbsp; [`repos`](https://risuhfoundry.github.io/risuhfoundry/terminal.html?cmd=repos) &nbsp; / &nbsp; [`git log`](https://risuhfoundry.github.io/risuhfoundry/terminal.html?cmd=git%20log)
 
 <sub>Badges use public GitHub metrics and may be cached. Terminal commands fetch public data from the GitHub API.</sub>
 
