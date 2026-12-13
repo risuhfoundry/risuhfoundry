@@ -1,155 +1,215 @@
-<a href="https://risuhfoundry.github.io/risuhfoundry/"><img src="./assets/terminal-profile.svg" width="100%" alt="Foundry animated developer terminal — Rishab Gautam. Click to launch the interactive web shell."/></a>
+<div align="center">
+  <a href="https://risuhfoundry.github.io/risuhfoundry/">
+    <img src="./assets/foundry-profile.svg" width="100%" alt="Rishab Gautam — student developer and systems builder. Open the interactive terminal." />
+  </a>
 
-<pre>
-<strong>visitor@foundry:~$ help</strong>
-  <a href="https://risuhfoundry.github.io/risuhfoundry/?cmd=about"><code>about</code></a>             Developer identity
-  <a href="https://risuhfoundry.github.io/risuhfoundry/?cmd=projects%20--all"><code>projects --all</code></a>    Explore all curated projects
-  <a href="https://risuhfoundry.github.io/risuhfoundry/?cmd=neofetch"><code>neofetch</code></a>          Technology stack
-  <a href="https://risuhfoundry.github.io/risuhfoundry/?cmd=achievements"><code>achievements</code></a>      Recognition log
-  <a href="https://risuhfoundry.github.io/risuhfoundry/?cmd=stats"><code>stats</code></a>             Live GitHub metrics
-  <a href="https://risuhfoundry.github.io/risuhfoundry/?cmd=repos"><code>repos</code></a>             Public repositories
-  <a href="https://risuhfoundry.github.io/risuhfoundry/?cmd=git%20log"><code>git log</code></a>           Recent profile commits
-  <a href="https://risuhfoundry.github.io/risuhfoundry/?cmd=tour"><code>tour</code></a>              Animated guided portfolio tour
-  <a href="https://risuhfoundry.github.io/risuhfoundry/?cmd=contact"><code>contact</code></a>           Connect with me
-  <a href="https://risuhfoundry.github.io/risuhfoundry/?cmd=ls"><code>ls</code></a>                Browse the virtual filesystem
-  <a href="https://risuhfoundry.github.io/risuhfoundry/?cmd=shortcuts"><code>shortcuts</code></a>         Keyboard controls
+  [`./portfolio --interactive`](https://risuhfoundry.github.io/risuhfoundry/) &nbsp;·&nbsp; [`start tour`](https://risuhfoundry.github.io/risuhfoundry/?cmd=tour) &nbsp;·&nbsp; [`help`](https://risuhfoundry.github.io/risuhfoundry/?cmd=help) &nbsp;·&nbsp; [`email`](mailto:risuhfoundry@gmail.com)
+</div>
 
-  <a href="https://risuhfoundry.github.io/risuhfoundry/"><strong>[ ENTER ] Launch full interactive terminal ↗</strong></a>
-</pre>
+## `01 / whoami`
 
-<details>
-<summary><code>visitor@foundry:~$ cat about.txt</code></summary>
+I build practical software and hardware prototypes that connect devices, intelligent workflows and usable interfaces. My interests span **AI applications, embedded systems, local-first architecture and full-stack product development**.
 
 ```text
-RISHAB GAUTAM / risuhfoundry
-Student developer · Systems builder
-
-I build practical software and hardware prototypes,
-from microcontroller firmware to AI applications and
-cloud-connected software.
-
-Focus: local-first systems, device integration,
-       developer tools and applied AI.
-Approach: prototype → validate → iterate.
+  handle       risuhfoundry
+  role         Student developer / Systems builder
+  approach     prototype → validate → iterate
+  interests    applied AI · device integration · developer tools
 ```
 
-<a href="https://risuhfoundry.github.io/risuhfoundry/?cmd=about"><code>[ run in terminal ↗ ]</code></a>
+[`cat about.txt`](https://risuhfoundry.github.io/risuhfoundry/?cmd=about) &nbsp; / &nbsp; [`neofetch`](https://risuhfoundry.github.io/risuhfoundry/?cmd=neofetch)
 
-</details>
+---
 
-<details open>
-<summary><code>visitor@foundry:~$ projects --all</code></summary>
+## `02 / ls ~/projects`
 
-<pre>
-~/projects
-├── <a href="https://risuhfoundry.github.io/risuhfoundry/?cmd=cat%20Guardian-X">Guardian-X/</a>           [FIRMWARE]
-│   Palm-based dismissal · ESP32-S3 / C++ / SEN0677
-│   Storage and Wi-Fi provisioning implemented.
-│   Hardware validation and full workflow pending.
-├── <a href="https://risuhfoundry.github.io/risuhfoundry/?cmd=cat%20YANTRA">YANTRA/</a>               [PROTOTYPE]
-│   AI learning · Next.js / Supabase / Python
-├── <a href="https://risuhfoundry.github.io/risuhfoundry/?cmd=cat%20Auvia">Auvia/</a>                [DEVELOPMENT]
-│   Windows audio routing · Rust / WASAPI / Tauri
-├── <a href="https://risuhfoundry.github.io/risuhfoundry/?cmd=cat%20Witness">Witness/</a>              [HACKATHON]
-│   Multimodal mystery · Gemini Live / FastAPI
-├── <a href="https://risuhfoundry.github.io/risuhfoundry/?cmd=cat%20PresenTap">PresenTap/</a>            [MVP]
-│   RFID attendance · ESP8266 / RC522 / Supabase
-└── <a href="https://risuhfoundry.github.io/risuhfoundry/?cmd=cat%20Vaidy">Vaidy/</a>                [PROTOTYPE]
-    Health report extraction · Python / ONNX / NIM
-    Not a medical diagnosis tool.
+<sub>SELECTED BUILDS · CLICK A REPOSITORY TO EXPLORE THE SOURCE</sub>
 
-<a href="https://risuhfoundry.github.io/risuhfoundry/?cmd=projects%20--all"><code>[ explore all projects ↗ ]</code></a>
-</pre>
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<sub><code>EMBEDDED SYSTEMS</code></sub>
+
+### [Guardian X](https://github.com/risuhfoundry/Guardian-X)
+
+Palm-based student dismissal firmware. Local storage and provisioning implemented; hardware validation and full workflow pending.
+
+<sub><code>ESP32-S3 · C++ · SEN0677</code></sub>
+
+[Source ↗](https://github.com/risuhfoundry/Guardian-X) · [`terminal`](https://risuhfoundry.github.io/risuhfoundry/?cmd=cat%20Guardian-X)
+
+</td>
+<td width="50%" valign="top">
+
+<sub><code>AI / EDUCATION</code></sub>
+
+### [Yantra](https://github.com/risuhfoundry/YANTRA)
+
+AI-native learning prototype with authentication, learner profiles, chat and an interactive Python room.
+
+<sub><code>Next.js · Supabase · Python</code></sub>
+
+[Source ↗](https://github.com/risuhfoundry/YANTRA) · [`terminal`](https://risuhfoundry.github.io/risuhfoundry/?cmd=cat%20YANTRA)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<sub><code>NATIVE DESKTOP</code></sub>
+
+### [Auvia](https://github.com/risuhfoundry/Auvia)
+
+Windows multi-output audio routing application under development.
+
+<sub><code>Rust · WASAPI · Tauri</code></sub>
+
+[Source ↗](https://github.com/risuhfoundry/Auvia) · [`terminal`](https://risuhfoundry.github.io/risuhfoundry/?cmd=cat%20Auvia)
+
+</td>
+<td width="50%" valign="top">
+
+<sub><code>MULTIMODAL AI</code></sub>
+
+### [Witness](https://github.com/risuhfoundry/Witness)
+
+Room-aware mystery game using camera input and real-time AI voice. Hackathon build.
+
+<sub><code>Gemini Live · FastAPI · React</code></sub>
+
+[Source ↗](https://github.com/risuhfoundry/Witness) · [`terminal`](https://risuhfoundry.github.io/risuhfoundry/?cmd=cat%20Witness)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<sub><code>IOT / EDUCATION</code></sub>
+
+### [PresenTap](https://github.com/risuhfoundry/PresenTap)
+
+RFID attendance platform MVP for schools and colleges.
+
+<sub><code>ESP8266 · RC522 · Supabase</code></sub>
+
+[Source ↗](https://github.com/risuhfoundry/PresenTap) · [`terminal`](https://risuhfoundry.github.io/risuhfoundry/?cmd=cat%20PresenTap)
+
+</td>
+<td width="50%" valign="top">
+
+<sub><code>APPLIED AI</code></sub>
+
+### [Vaidy](https://github.com/risuhfoundry/Vaidy)
+
+Health-report extraction, retrieval and evidence-aware chat prototype; not a diagnostic tool.
+
+<sub><code>Python · ONNX · NVIDIA NIM</code></sub>
+
+[Source ↗](https://github.com/risuhfoundry/Vaidy) · [`terminal`](https://risuhfoundry.github.io/risuhfoundry/?cmd=cat%20Vaidy)
+
+</td>
+</tr>
+</table>
 
 <details>
-<summary><code>ls -la ./archive</code> — additional public repositories</summary>
+<summary><strong><code>ls -la ./archive</code></strong> &nbsp;·&nbsp; Additional public projects</summary>
 
-<pre>
-<a href="https://risuhfoundry.github.io/risuhfoundry/?cmd=cat%20GUARDIANX">GUARDIANX</a>                 Staff dashboard + palm firmware
-<a href="https://risuhfoundry.github.io/risuhfoundry/?cmd=cat%20DismissFlow-EPS">DismissFlow-EPS</a>           QR-based pickup prototype
-<a href="https://risuhfoundry.github.io/risuhfoundry/?cmd=cat%20Vopai">Vopai</a>                     Conversational voice agents
-<a href="https://risuhfoundry.github.io/risuhfoundry/?cmd=cat%20Faraway-examshield">Faraway-examshield</a>        Examination security prototype
-<a href="https://risuhfoundry.github.io/risuhfoundry/?cmd=cat%20Sambal">Sambal</a>                    Community resource demo
-<a href="https://risuhfoundry.github.io/risuhfoundry/?cmd=cat%20Code-Editor-Yantra-">Code-Editor-Yantra-</a>       Browser code editor
-<a href="https://risuhfoundry.github.io/risuhfoundry/?cmd=cat%20Universal_Telegram_LLM_Bot">Universal_Telegram_LLM_Bot</a> Configurable Python LLM bot
-<a href="https://risuhfoundry.github.io/risuhfoundry/?cmd=cat%20Hercules">Hercules</a>                  Limited public documentation
-<a href="https://risuhfoundry.github.io/risuhfoundry/?cmd=cat%20Faraway-examshield-1">Faraway-examshield-1</a>      Related ExamShield repository
-<a href="https://risuhfoundry.github.io/risuhfoundry/?cmd=cat%20receipt">receipt</a>                   Hack Club generative-art activity
-
-Labels indicate development scope, not production readiness.
-</pre>
+| Repository | Scope |
+| :--- | :--- |
+| [Guardian X — web](https://github.com/risuhfoundry/GUARDIANX) | Staff dashboard and separate palm sensor firmware; integration unfinished. |
+| [DismissFlow](https://github.com/risuhfoundry/DismissFlow-EPS) | QR-based school pickup and teacher approval prototype. |
+| [Vopai](https://github.com/risuhfoundry/Vopai) | Conversational voice-agent builder using NVIDIA NIM and Sarvam AI. |
+| [ExamShield](https://github.com/risuhfoundry/Faraway-examshield) | Examination security and forensic watermark tracing prototype. |
+| [Sambal / Lifeline](https://github.com/risuhfoundry/Sambal) | Community resource allocation demo with simulated data. |
+| [Yantra Code Editor](https://github.com/risuhfoundry/Code-Editor-Yantra-) | Browser-based code editor development project. |
+| [Telegram LLM Bot](https://github.com/risuhfoundry/Universal_Telegram_LLM_Bot) | Configurable Python LLM bot. |
+| [Hercules](https://github.com/risuhfoundry/Hercules) | Repository with limited public documentation. |
+| [ExamShield alternate](https://github.com/risuhfoundry/Faraway-examshield-1) | Related ExamShield repository. |
+| [Receipt](https://github.com/risuhfoundry/receipt) | Hack Club generative-art activity. |
 
 </details>
 
-</details>
+[`projects --all`](https://risuhfoundry.github.io/risuhfoundry/?cmd=projects%20--all) &nbsp; / &nbsp; [`source index`](https://github.com/risuhfoundry?tab=repositories)
 
-<details>
-<summary><code>visitor@foundry:~$ neofetch</code></summary>
+<sub>Projects are labeled by development scope; prototypes and demos are not represented as production deployments.</sub>
+
+---
+
+## `03 / neofetch`
 
 ```text
-        ╭───────────╮    USER    rishab@foundry
-     ───┤           ├─── ROLE    Student developer
-     ───┤    </>    ├─── FOCUS   AI / Hardware / Software
-        ╰───────────╯
-
-LANGUAGES  TypeScript, JavaScript, Python, C++, Rust
-WEB        Next.js, React, Vite, Node.js, FastAPI
-DATA       Supabase, PostgreSQL, SQLite
-AI         Gemini, NVIDIA NIM, ONNX, Ollama, RAG
-EMBEDDED   ESP32, ESP8266, Arduino, RFID, OLED
-SYSTEMS    Rust, Tauri, WASAPI, Linux, Raspberry Pi
-TOOLS      Git, Docker, PlatformIO
+       ╭───────────╮
+    ───┤           ├───   rishab@foundry
+    ───┤    </>    ├───   AI / Embedded / Software
+    ───┤           ├───   Student developer
+       ╰───────────╯
 ```
 
-<a href="https://risuhfoundry.github.io/risuhfoundry/?cmd=neofetch"><code>[ run in terminal ↗ ]</code></a>
+**`LANGUAGES`**
 
-</details>
+![TypeScript](https://img.shields.io/badge/TypeScript-14212a?style=flat-square&logo=typescript&logoColor=80f4c3) ![JavaScript](https://img.shields.io/badge/JavaScript-14212a?style=flat-square&logo=javascript&logoColor=80f4c3) ![Python](https://img.shields.io/badge/Python-14212a?style=flat-square&logo=python&logoColor=80f4c3) ![C++](https://img.shields.io/badge/C%2B%2B-14212a?style=flat-square&logo=cplusplus&logoColor=80f4c3) ![Rust](https://img.shields.io/badge/Rust-14212a?style=flat-square&logo=rust&logoColor=80f4c3)
 
-<details>
-<summary><code>visitor@foundry:~$ achievements</code></summary>
+**`APPLICATIONS`**
+
+![Next.js](https://img.shields.io/badge/Next.js-14212a?style=flat-square&logo=nextdotjs&logoColor=80f4c3) ![React](https://img.shields.io/badge/React-14212a?style=flat-square&logo=react&logoColor=80f4c3) ![Node.js](https://img.shields.io/badge/Node.js-14212a?style=flat-square&logo=nodedotjs&logoColor=80f4c3) ![FastAPI](https://img.shields.io/badge/FastAPI-14212a?style=flat-square&logo=fastapi&logoColor=80f4c3) ![Supabase](https://img.shields.io/badge/Supabase-14212a?style=flat-square&logo=supabase&logoColor=80f4c3) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-14212a?style=flat-square&logo=postgresql&logoColor=80f4c3)
+
+**`AI / INTELLIGENCE`**
+
+![Gemini](https://img.shields.io/badge/Gemini-14212a?style=flat-square&logo=googlegemini&logoColor=80f4c3) ![NVIDIA NIM](https://img.shields.io/badge/NVIDIA_NIM-14212a?style=flat-square&logo=nvidia&logoColor=80f4c3) ![ONNX](https://img.shields.io/badge/ONNX-14212a?style=flat-square&logo=onnx&logoColor=80f4c3) ![Ollama](https://img.shields.io/badge/Ollama-14212a?style=flat-square&logo=ollama&logoColor=80f4c3)
+
+**`HARDWARE / SYSTEMS`**
+
+![ESP32](https://img.shields.io/badge/ESP32-14212a?style=flat-square&logo=espressif&logoColor=80f4c3) ![Arduino](https://img.shields.io/badge/Arduino-14212a?style=flat-square&logo=arduino&logoColor=80f4c3) ![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-14212a?style=flat-square&logo=raspberrypi&logoColor=80f4c3) ![PlatformIO](https://img.shields.io/badge/PlatformIO-14212a?style=flat-square&logo=platformio&logoColor=80f4c3) ![Tauri](https://img.shields.io/badge/Tauri-14212a?style=flat-square&logo=tauri&logoColor=80f4c3) ![Linux](https://img.shields.io/badge/Linux-14212a?style=flat-square&logo=linux&logoColor=80f4c3) ![Docker](https://img.shields.io/badge/Docker-14212a?style=flat-square&logo=docker&logoColor=80f4c3) ![Git](https://img.shields.io/badge/Git-14212a?style=flat-square&logo=git&logoColor=80f4c3)
+
+<sub>Also working with ESP8266, RFID, OLED interfaces, Bluetooth, WASAPI, SQLite, retrieval-augmented generation and speech interfaces.</sub>
+
+---
+
+## `04 / cat recognition.log`
+
+| Event | Record |
+| :--- | :--- |
+| Kala Tech AI Innovation Sprint | **1st place · team of two** |
+| National Innovation Challenge 2.0 | Participant |
+| iQOO Builders Cup | Participant |
+| Gemini Live Agent Challenge | Witness project |
+| FAR AWAY Hackathon | Vopai project |
+
+[`read recognition.log`](https://risuhfoundry.github.io/risuhfoundry/?cmd=achievements)
+
+---
+
+## `05 / git status`
+
+<div align="center">
+
+[![GitHub followers](https://img.shields.io/github/followers/risuhfoundry?style=flat-square&label=FOLLOWERS&logo=github&logoColor=80f4c3&color=317760&labelColor=14212a)](https://github.com/risuhfoundry?tab=followers)
+[![Repository stars](https://img.shields.io/github/stars/risuhfoundry?style=flat-square&label=STARS&logo=github&logoColor=80f4c3&color=317760&labelColor=14212a)](https://github.com/risuhfoundry?tab=repositories)
+
+</div>
 
 ```text
-[1ST PLACE]    Kala Tech AI Innovation Sprint
-               Team of two
-[PARTICIPANT]  National Innovation Challenge 2.0
-[PARTICIPANT]  iQOO Builders Cup
-[PROJECT]      Gemini Live Agent Challenge / Witness
-[PROJECT]      FAR AWAY Hackathon / Vopai
+  $ git remote -v
+  origin  github.com/risuhfoundry
 ```
 
-<a href="https://risuhfoundry.github.io/risuhfoundry/?cmd=achievements"><code>[ run in terminal ↗ ]</code></a>
+[`stats`](https://risuhfoundry.github.io/risuhfoundry/?cmd=stats) &nbsp; / &nbsp; [`repos`](https://risuhfoundry.github.io/risuhfoundry/?cmd=repos) &nbsp; / &nbsp; [`git log`](https://risuhfoundry.github.io/risuhfoundry/?cmd=git%20log)
 
-</details>
+<sub>Badges use public GitHub metrics and may be cached. Terminal commands fetch public data from the GitHub API.</sub>
 
-<details>
-<summary><code>visitor@foundry:~$ stats</code></summary>
+---
 
-[![Followers](https://img.shields.io/github/followers/risuhfoundry?style=flat-square&label=followers&color=348d72&labelColor=11151c)](https://github.com/risuhfoundry?tab=followers)
-[![Stars](https://img.shields.io/github/stars/risuhfoundry?style=flat-square&label=stars&color=3677aa&labelColor=11151c)](https://github.com/risuhfoundry?tab=repositories)
+## `06 / connect`
 
-<a href="https://risuhfoundry.github.io/risuhfoundry/?cmd=stats"><code>[ fetch live GitHub data ↗ ]</code></a> · <a href="https://risuhfoundry.github.io/risuhfoundry/?cmd=repos"><code>[ list current repositories ↗ ]</code></a>
+Open to collaboration on practical AI applications, embedded systems, developer tools and software prototypes.
 
-Badges use public GitHub data and may be cached. The web shell fetches public data on request.
+[Email](mailto:risuhfoundry@gmail.com) &nbsp;·&nbsp; [GitHub](https://github.com/risuhfoundry) &nbsp;·&nbsp; [Interactive portfolio](https://risuhfoundry.github.io/risuhfoundry/)
 
-</details>
+<div align="center">
 
-<details>
-<summary><code>visitor@foundry:~$ contact</code></summary>
+`visitor@foundry:~$ keep_building ▌`
 
-<pre>
-Open to collaboration on practical AI, embedded systems,
-developer tools and software prototypes.
+<sub>FOUNDRY / BUILD · VALIDATE · ITERATE</sub>
 
-EMAIL   <a href="mailto:risuhfoundry@gmail.com">risuhfoundry@gmail.com</a>
-GITHUB  <a href="https://github.com/risuhfoundry">@risuhfoundry</a>
-</pre>
-
-<a href="https://risuhfoundry.github.io/risuhfoundry/?cmd=contact"><code>[ open in terminal ↗ ]</code></a>
-
-</details>
-
-<pre>
-<strong>visitor@foundry:~$ <a href="https://risuhfoundry.github.io/risuhfoundry/">./portfolio --interactive</a> ▌</strong>
-</pre>
-
-<sub>Click commands to open the actual browser shell. Expand terminal sections to read their output directly on GitHub. The terminal is a read-only virtual environment; GitHub README files cannot execute JavaScript.</sub>
+</div>
