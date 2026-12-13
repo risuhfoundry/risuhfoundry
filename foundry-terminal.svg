@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="350" viewBox="0 0 1000 350" role="img" aria-labelledby="title desc">
+<title id="title">RISUHFOUNDRY // Developer terminal</title>
+<desc id="desc">Rishab Gautam, student developer building AI, embedded systems and full-stack products.</desc>
+<defs>
+  <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#071219"/><stop offset="1" stop-color="#03080d"/></linearGradient>
+  <linearGradient id="edge"><stop stop-color="#35f2b4"/><stop offset="1" stop-color="#158dba" stop-opacity=".3"/></linearGradient>
+  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#70cdb7" stroke-opacity=".055"/></pattern>
+  <clipPath id="clip"><rect x="1" y="1" width="998" height="348" rx="13"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+<rect width="1000" height="350" fill="url(#bg)"/>
+<rect width="1000" height="350" fill="url(#grid)"/>
+<path d="M0 43H1000" stroke="#1d3942"/>
+<rect width="1000" height="43" fill="#101e26"/>
+<circle cx="23" cy="21" r="5" fill="#f07878"/><circle cx="41" cy="21" r="5" fill="#e7b966"/><circle cx="59" cy="21" r="5" fill="#35f2b4"/>
+<g font-family="monospace" font-size="12" fill="#83a4ae">
+<text x="83" y="25">risuhfoundry / developer-terminal</text><text x="975" y="25" text-anchor="end">PROFILE.SYS</text>
+</g>
+<g font-family="monospace">
+<text x="32" y="78" fill="#35f2b4" font-size="15">rishab@foundry:~$ <tspan fill="#a6bdc6">whoami</tspan></text>
+<text x="30" y="134" font-size="47" font-weight="bold" letter-spacing="-1.4" fill="#effff9">RISHAB GAUTAM</text>
+<text x="33" y="167" font-size="16" letter-spacing="1.4" fill="#38e7b4">STUDENT DEVELOPER // SYSTEMS BUILDER</text>
+<path d="M33 189H645" stroke="#28464c"/>
+<text x="33" y="215" font-size="15" fill="#8aa7b1">01 <tspan fill="#e2f3f2">Artificial intelligence</tspan></text>
+<text x="33" y="239" font-size="15" fill="#8aa7b1">02 <tspan fill="#e2f3f2">Embedded systems &amp; IoT</tspan></text>
+<text x="33" y="263" font-size="15" fill="#8aa7b1">03 <tspan fill="#e2f3f2">Full-stack &amp; desktop software</tspan></text>
+<text x="33" y="302" font-size="13" fill="#35f2b4">rishab@foundry:~$ <tspan fill="#a6bdc6">build --with-purpose</tspan></text>
+<rect x="364" y="290" width="8" height="15" fill="#35f2b4"/>
+</g>
+<g fill="none" stroke="#2a8a83" stroke-width="1.2" opacity=".7">
+<path d="M667 91h58l20 20h48M667 132h42l20 20h64M667 173h126M667 214h42l20-20h64M667 255h58l20-20h48"/>
+<path d="M891 111h42l19-19h48M891 152h56l19-19h34M891 194h56l19 19h34M891 235h42l19 19h48"/>
+<rect x="781" y="93" width="123" height="161" rx="9" fill="#0b1b22" stroke="#36d6b2"/>
+<rect x="793" y="105" width="99" height="137" rx="5"/>
+<path d="M812 160l-13 14 13 14M873 160l13 14-13 14M850 155l-15 38" stroke="#35f2b4" stroke-width="2.7"/>
+</g>
+<g fill="#35f2b4"><circle cx="667" cy="91" r="3"/><circle cx="667" cy="132" r="3"/><circle cx="667" cy="173" r="3"/><circle cx="667" cy="214" r="3"/><circle cx="667" cy="255" r="3"/></g>
+<text x="842" y="129" text-anchor="middle" font-family="monospace" font-size="10" letter-spacing="1" fill="#85b4ae">CORE / RG</text>
+<text x="842" y="225" text-anchor="middle" font-family="monospace" font-size="10" fill="#85b4ae">CIRCUIT → CODE</text>
+<rect y="322" width="1000" height="28" fill="#0c1b22"/><path d="M0 322H1000" stroke="#1d3942"/>
+<g font-family="monospace" font-size="11" fill="#7899a3"><circle cx="23" cy="336" r="3.5" fill="#35f2b4"/><text x="34" y="340">MODE: BUILD / LEARN / ITERATE</text><text x="975" y="340" text-anchor="end">HARDWARE × SOFTWARE × AI</text></g>
+</g><rect x=".7" y=".7" width="998.6" height="348.6" rx="13" stroke="url(#edge)" fill="none"/>
+</svg>
