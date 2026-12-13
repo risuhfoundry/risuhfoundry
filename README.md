@@ -3,7 +3,9 @@
     <img src="./assets/foundry-profile.svg" width="100%" alt="Rishab Gautam — student developer and systems builder. Open the interactive cyber portfolio." />
   </a>
 
-  [**Launch futuristic portfolio ↗**](https://risuhfoundry.github.io/risuhfoundry/) &nbsp;·&nbsp; [`./terminal`](https://risuhfoundry.github.io/risuhfoundry/terminal.html) &nbsp;·&nbsp; [`start tour`](https://risuhfoundry.github.io/risuhfoundry/terminal.html?cmd=tour) &nbsp;·&nbsp; [`help`](https://risuhfoundry.github.io/risuhfoundry/terminal.html?cmd=help) &nbsp;·&nbsp; [`email`](mailto:risuhfoundry@gmail.com)
+  <a href="https://risuhfoundry.github.io/risuhfoundry/"><img src="./assets/launch-portfolio.svg" width="440" alt="Launch interactive cyber portfolio" /></a>
+
+  [`./terminal`](https://risuhfoundry.github.io/risuhfoundry/terminal.html) &nbsp;·&nbsp; [`start tour`](https://risuhfoundry.github.io/risuhfoundry/terminal.html?cmd=tour) &nbsp;·&nbsp; [`help`](https://risuhfoundry.github.io/risuhfoundry/terminal.html?cmd=help) &nbsp;·&nbsp; [`email`](mailto:risuhfoundry@gmail.com)
 </div>
 
 ## `01 / whoami`
