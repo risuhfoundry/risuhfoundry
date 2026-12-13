@@ -25,6 +25,18 @@ I build practical software and hardware prototypes that connect devices, intelli
 
 <sub>SELECTED BUILDS · CLICK A REPOSITORY TO EXPLORE THE SOURCE</sub>
 
+### ExtraPay — Featured project
+
+`SAAS / PRIVATE PREVIEW`
+
+Application preview for independent professionals who need to price extra work. Currently in early-stage development; no project or financial data is stored.
+
+<sub><code>Next.js · TypeScript</code></sub>
+
+[Private repository ↗](https://github.com/risuhfoundry/ExtraPay) · [`terminal`](https://risuhfoundry.github.io/risuhfoundry/terminal.html?cmd=cat%20ExtraPay)
+
+<sub>Source access is restricted to authorized collaborators.</sub>
+
 <table>
 <tr>
 <td width="50%" valign="top">
