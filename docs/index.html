@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>RISUHFOUNDRY // Terminal</title>
+<style>
+:root{--bg:#070c10;--panel:#0a1319;--bar:#101e25;--fg:#c4d3d9;--accent:#46edb3;--muted:#91a9b3;--border:#27413e;--link:#8cd9ff;--error:#ff9494;--mono:ui-monospace,SFMono-Regular,Consolas,"Liberation Mono",monospace}
+*{box-sizing:border-box}html,body{height:100%;margin:0}body{background:radial-gradient(ellipse at 50% 0,#14262a,var(--bg) 60%);color:var(--fg);font:14px/1.65 var(--mono);display:flex;align-items:center;justify-content:center;padding:22px}
+button,input{font:inherit}button,a,input{-webkit-tap-highlight-color:transparent}a{color:var(--link);text-underline-offset:3px}a:hover{color:var(--accent)}button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline-offset:3px}.terminal{width:min(1100px,100%);height:min(850px,100%);border:1px solid var(--border);border-radius:13px;overflow:hidden;display:flex;flex-direction:column;background:var(--panel);box-shadow:0 25px 90px #0008}.bar{display:flex;align-items:center;gap:8px;background:var(--bar);padding:12px 16px;border-bottom:1px solid var(--border);flex-wrap:wrap}.dot{height:10px;width:10px;border-radius:50%;display:inline-block}.red{background:#f47c77}.yellow{background:#e4be64}.green{background:#47d69f}.title{color:var(--muted);font-size:12px;flex:1;margin-left:8px}.bar a{font-size:12px}.screen{flex:1;min-height:0;overflow:auto;padding:24px;scrollbar-color:var(--border) transparent}.brand{font-size:clamp(24px,5vw,48px);letter-spacing:-2px;font-weight:800;color:var(--accent);line-height:1.1;margin:6px 0 14px}.muted{color:var(--muted)}.accent,.prompt{color:var(--accent)}.prompt{font-weight:700}.error{color:var(--error)}.entry{margin:0 0 17px;white-space:pre-wrap;overflow-wrap:anywhere}.entry p{margin:5px 0}.entry strong{color:var(--accent)}.row{display:flex;gap:10px;align-items:baseline}.row .prompt{flex:none}.command{flex:1;min-width:0;border:0;background:transparent;color:var(--fg);padding:8px 0;outline:none!important;caret-color:var(--accent)}.row:focus-within{border-bottom:1px solid var(--border)}.quick{display:flex;flex-wrap:wrap;gap:7px;border-top:1px solid var(--border);padding:10px 16px}.quick button{color:var(--accent);background:transparent;border:1px solid var(--border);border-radius:4px;padding:5px 10px;cursor:pointer}.quick button:hover{background:var(--bar)}.foot{padding:7px 16px;color:var(--muted);font-size:11px;background:var(--bar);border-top:1px solid var(--border)}.project{margin:8px 0 15px}.project a{font-weight:700}.tag{color:var(--accent)}.banner{margin-bottom:24px}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}@media(max-width:620px){body{padding:0}.terminal{height:100%;width:100%;border-radius:0;border:0}.screen{padding:14px}.bar{padding:12px}.quick{padding:8px}.row{flex-wrap:wrap;gap:0}.command{flex-basis:100%;font-size:16px}.brand{letter-spacing:-1px}}
+</style>
+</head>
+<body>
+<main class="terminal" aria-label="Interactive developer portfolio">
+<header class="bar"><span class="dot red" aria-hidden="true"></span><span class="dot yellow" aria-hidden="true"></span><span class="dot green" aria-hidden="true"></span><span class="title">rishab@foundry: ~/portfolio</span><a href="https://github.com/risuhfoundry">github ↗</a></header>
+<section class="screen" id="screen">
+<div id="output" role="log" aria-live="polite" aria-relevant="additions"></div>
+<form class="row" id="form"><label class="prompt" for="cmd">visitor@foundry:~$</label><input id="cmd" class="command" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Terminal command" placeholder="type help..." enterkeyhint="go"></form>
+</section>
+<nav class="quick" aria-label="Quick commands"><button data-cmd="help">help</button><button data-cmd="whoami">whoami</button><button data-cmd="projects">projects</button><button data-cmd="skills">skills</button><button data-cmd="achievements">achievements</button><button data-cmd="stats">stats</button><button data-cmd="contact">contact</button><button data-cmd="clear">clear</button></nav>
+<footer class="foot">TAB autocomplete · ↑ ↓ command history · Ctrl+L clear · portfolio shell / no system access</footer>
+</main>
+<noscript>This terminal requires JavaScript. <a href="https://github.com/risuhfoundry">Visit the GitHub profile.</a></noscript>
+<script>
+"use strict";
+const owner="risuhfoundry", base="https://github.com/"+owner+"/";
+const projects=[
+["Guardian-X","Guardian X","FIRMWARE","Local-first palm-based student dismissal; storage and Wi-Fi provisioning implemented. Hardware validation and full dismissal workflow pending.","ESP32-S3, C++, SEN0677, PlatformIO"],
+["YANTRA","Yantra","PROTOTYPE","AI-native learning platform with authentication, profiles, chat and Python Room.","Next.js, Supabase, Python, Pyodide"],
+["Auvia","Auvia","DEVELOPMENT","Native Windows multi-output audio routing.","Rust, WASAPI, Tauri, React"],
+["Witness","Witness","HACKATHON","Room-aware mystery game using vision and live AI voice.","Gemini Live, FastAPI, React, Google Cloud"],
+["PresenTap","PresenTap","MVP","RFID attendance platform targeting educational institutions.","ESP8266, RC522, Next.js, Supabase"],
+["Vaidy","Vaidy","PROTOTYPE","Health-report extraction and evidence-aware chat; not a medical diagnosis tool.","Python, SQLite, ONNX, NVIDIA NIM"],
+["GUARDIANX","Guardian X web","PROTOTYPE","Staff dashboard and separate palm sensor firmware; integration unfinished.","React, Supabase, ESP32-S3"],
+["DismissFlow-EPS","DismissFlow","PROTOTYPE","QR-based school pickup and teacher approval.","Next.js, Supabase"],
+["Vopai","Vopai","HACKATHON","Conversational voice agent builder.","NVIDIA NIM, Sarvam AI, TypeScript"],
+["Faraway-examshield","ExamShield","PROTOTYPE","Examination security and forensic watermark tracing.","Next.js, Supabase, Python"],
+["Sambal","Sambal / Lifeline","DEMO","Community resource allocation demo with simulated data.","React, TypeScript"],
+["Code-Editor-Yantra-","Yantra Code Editor","DEVELOPMENT","Browser-based code editor.","Next.js, TypeScript"],
+["Universal_Telegram_LLM_Bot","Telegram LLM Bot","UTILITY","Configurable OpenAI-compatible LLM bot.","Python"],
+["Hercules","Hercules","REPOSITORY","Limited public documentation.",""],
+["Faraway-examshield-1","ExamShield alternate","RELATED","Related ExamShield repository.",""],
+["receipt","Receipt","ACTIVITY","Hack Club generative-art activity repository.","p5.js"]
+];
+const out=document.querySelector("#output"), screen=document.querySelector("#screen"), input=document.querySelector("#cmd"), form=document.querySelector("#form");
+const history=[];let historyIndex=0,theme="green",generation=0;
+const commands=["help","whoami","about","projects","ls","tree","skills","neofetch","achievements","contact","stats","repos","open","cat","theme","history","clear","date","pwd","echo","github"];
+function node(tag,text,cls){const el=document.createElement(tag);if(text!==undefined)el.textContent=text;if(cls)el.className=cls;return el}
+function block(){const el=node("div",undefined,"entry");out.append(el);return el}
+function print(text,cls){const el=block();el.append(node("div",text,cls));return el}
+function line(el,text,cls){el.append(node("div",text,cls))}
+function link(url,text){const a=node("a",text);a.href=url;a.target="_blank";a.rel="noopener noreferrer";return a}
+function down(){screen.scrollTop=screen.scrollHeight}
+function boot(){const el=block();el.classList.add("banner");el.append(node("div","RISUHFOUNDRY","brand"));line(el,"// RISHAB GAUTAM · DEVELOPER PORTFOLIO","accent");line(el,"AI applications / Embedded systems / Full-stack software","muted");line(el,"Welcome to my interactive portfolio. Type help to get started.");line(el,"This is a browser-based portfolio shell, not a remote system.","muted");}
+function showProjects(all){const el=block();line(el,all?"~/projects — curated public repositories":"~/projects — featured builds","accent");(all?projects:projects.slice(0,6)).forEach(p=>{const row=node("div",undefined,"project");row.append(document.createTextNode("├── "),link(base+p[0],p[1]),node("span","  ["+p[2]+"]","tag"));line(row,"    "+p[3]);if(p[4])line(row,"    "+p[4],"muted");el.append(row)});if(!all)line(el,"Run projects --all for more, or cat <repository> for details.","muted")}
+function find(name){return projects.find(p=>p[0].toLowerCase()===name.toLowerCase()||p[1].toLowerCase()===name.toLowerCase())}
+let publicCache;
+async function publicRepos(){if(publicCache)return publicCache;let page=1,all=[];for(;page<=5;page++){const r=await fetch("https://api.github.com/users/"+owner+"/repos?per_page=100&page="+page+"&sort=updated");if(!r.ok)throw Error("GitHub API unavailable ("+r.status+")");const items=await r.json();all.push(...items);if(items.length<100)break}publicCache=all;return all}
+async function live(cmd){const el=print("Querying public GitHub API...","muted"),g=generation;try{const repos=await publicRepos();if(g!==generation)return;el.replaceChildren();if(cmd==="repos"){line(el,"PUBLIC REPOSITORIES / "+repos.length,"accent");for(const p of repos){const row=node("div");row.append(link(base+encodeURIComponent(p.name),p.name),document.createTextNode("  |  "+(p.language||"—")+"  |  updated "+p.updated_at.slice(0,10)));el.append(row)}}else{const r=await fetch("https://api.github.com/users/"+owner);if(!r.ok)throw Error("GitHub API unavailable ("+r.status+")");const u=await r.json();if(g!==generation)return;line(el,"GITHUB / PUBLIC METRICS","accent");line(el,"Public repos  : "+u.public_repos);line(el,"Followers     : "+u.followers);line(el,"Following     : "+u.following);line(el,"Repo stars    : "+repos.reduce((n,p)=>n+p.stargazers_count,0));line(el,"Source: GitHub REST API · public repositories only","muted")}}catch(e){if(g!==generation)return;el.replaceChildren();line(el,"Could not load live GitHub data. Try again later.","error");el.append(link("https://github.com/"+owner,"Open GitHub profile"))}down()}
+function run(raw){const value=raw.trim();if(!value)return;history.push(value);historyIndex=history.length;const echo=block();echo.append(node("span","visitor@foundry:~$ ","prompt"),document.createTextNode(value));const [cmd,...args]=value.split(/\s+/);const arg=args.join(" ");switch(cmd.toLowerCase()){
+case "help":print("AVAILABLE COMMANDS\n  whoami / about   Identity and focus\n  projects         Featured projects\n  projects --all   Complete curated project tree\n  repos            Live public repository list\n  cat <project>    Project details\n  open <project>   Repository link\n  skills/neofetch  Technology stack\n  achievements     Competition record\n  stats            Live GitHub metrics\n  contact          Get in touch\n  theme <name>     green, amber, ice\n  history          Command history\n  clear            Clear terminal\n  pwd / date / echo  Shell utilities\n  github           GitHub profile\n\nUse Tab to complete commands and arrow keys for history.");break;
+case "whoami":case "about":print("RISHAB GAUTAM\nStudent developer / Systems builder\n\nI build practical software and hardware prototypes, from microcontroller firmware to AI applications and cloud-connected software.\n\nFocus: local-first systems, device integration, developer tools and applied AI.\nFrom the circuit board to the cloud.");break;
+case "projects":case "ls":case "tree":showProjects(args.includes("--all")||args.includes("-a"));break;
+case "cat":case "open":{const p=find(arg);if(!p){print("Unknown project. Try projects --all.","error");break}const el=block();el.append(link(base+p[0],p[1]+" ↗"));if(cmd==="cat"){line(el,"["+p[2]+"]","accent");line(el,p[3]);line(el,p[4],"muted")}break}
+case "skills":case "neofetch":print("╭───────────╮   USER    rishab@foundry\n│  < / >    │   ROLE    Student developer\n╰───────────╯   FOCUS   AI / Hardware / Software\n\nLANGUAGES   TypeScript, JavaScript, Python, C++, Rust\nWEB         Next.js, React, Vite, Node.js, FastAPI\nDATA        Supabase, PostgreSQL, SQLite\nAI          Gemini, NVIDIA NIM, ONNX, Ollama, RAG\nEMBEDDED    ESP32, ESP8266, Arduino, RFID, OLED\nSYSTEMS     Rust, Tauri, WASAPI, Linux, Raspberry Pi\nTOOLS       Git, Docker, PlatformIO");break;
+case "achievements":print("[1ST PLACE]    Kala Tech AI Innovation Sprint (team of two)\n[PARTICIPANT]  National Innovation Challenge 2.0\n[PARTICIPANT]  iQOO Builders Cup\n[PROJECT]      Gemini Live Agent Challenge / Witness\n[PROJECT]      FAR AWAY Hackathon / Vopai");break;
+case "stats":case "repos":live(cmd.toLowerCase());break;
+case "contact":{const el=block();line(el,"Open to collaboration on practical AI, embedded systems and software.");el.append(link("mailto:risuhfoundry@gmail.com","risuhfoundry@gmail.com"),document.createTextNode("  |  "),link("https://github.com/"+owner,"@risuhfoundry"));break}
+case "github":block().append(link("https://github.com/"+owner,"github.com/"+owner));break;
+case "clear":generation++;out.replaceChildren();break;
+case "history":print(history.map((h,i)=>(i+1)+"  "+h).join("\n"));break;
+case "theme":{const colors={green:"#46edb3",amber:"#ffc16b",ice:"#92d9ff"};if(!Object.hasOwn(colors,arg)){print("Usage: theme green | amber | ice","error");break}theme=arg;document.documentElement.style.setProperty("--accent",colors[theme]);print("Theme set: "+theme,"accent");break}
+case "pwd":print("/home/visitor/portfolio");break;
+case "date":print(new Date().toLocaleString());break;
+case "echo":print(arg);break;
+default:print(cmd+": command not found. Type help.","error")}
+down()}
+form.addEventListener("submit",e=>{e.preventDefault();run(input.value);input.value="";input.focus()});
+document.querySelectorAll("[data-cmd]").forEach(b=>b.addEventListener("click",()=>{run(b.dataset.cmd);input.focus()}));
+input.addEventListener("keydown",e=>{if(e.key==="ArrowUp"){e.preventDefault();historyIndex=Math.max(0,historyIndex-1);input.value=history[historyIndex]||""}else if(e.key==="ArrowDown"){e.preventDefault();historyIndex=Math.min(history.length,historyIndex+1);input.value=history[historyIndex]||""}else if(e.key==="Tab"&&input.value.trim()){const value=input.value.trim().toLowerCase();const options=commands.filter(c=>c.startsWith(value));if(options.length){e.preventDefault();if(options.length===1)input.value=options[0]+" ";else print(options.join("  "),"muted");down()}}else if(e.key.toLowerCase()==="l"&&e.ctrlKey){e.preventDefault();run("clear")}});
+boot();
+</script>
+</body></html>
