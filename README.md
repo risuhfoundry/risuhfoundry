@@ -19,6 +19,8 @@
   PHILOSOPHY  prototype → validate → iterate
   INTERESTS   local-first systems, developer tools, applied AI
   CONTACT     <a href="mailto:risuhfoundry@gmail.com">risuhfoundry@gmail.com</a>
+  WEB SHELL   <a href="https://risuhfoundry.github.io/risuhfoundry/">launch interactive terminal</a>
+              (requires GitHub Pages activation)
 
 <strong>rishab@foundry:~$ tree ~/projects --featured</strong>
 
